@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analog Schematic"
+  short_description: "Draw and check SKY130 transistor schematics from SPICE"
+  default_prompt: "Use $analog-schematic to draw and verify a datasheet-style PNG from my SKY130 netlist."

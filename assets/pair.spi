@@ -1,0 +1,9 @@
+* Differential stage with a load capacitor
+.subckt pair vdd vss bias inp inn out
+XM1 mirror inp tail vss sky130_fd_pr__nfet_01v8
+XM2 out inn tail vss sky130_fd_pr__nfet_01v8
+XM3 mirror mirror vdd vdd sky130_fd_pr__pfet_01v8
+XM4 out mirror vdd vdd sky130_fd_pr__pfet_01v8
+XM5 tail bias vss vss sky130_fd_pr__nfet_01v8
+XC1 out vss sky130_fd_pr__cap_mim_m3_1
+.ends pair
